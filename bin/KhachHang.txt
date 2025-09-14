@@ -1,0 +1,7 @@
+1,tran,van chi,1234564,109 kapakolong ,1234567,105
+2,tran,van dat,14567654,104 cao thang q11,1234586,101
+3,nguyen,van bao,1245542, 108 cao lanh q10,123456,104
+4,ta,trieu vy,1234564,68 tran phu q5,1234564,102
+5,tran,nhu y,0123456789,68 phu dinh q8,012345678,104
+1,nguyen,van c,1234564,108 q88,165645465,105
+10,1,1,1,1,1,1

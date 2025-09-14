@@ -1,0 +1,44 @@
+
+Mã phiếu thuê: 1
+Mã khách hàng: 1
+Mã nhân viên: 2
+Mã phòng: 105
+Ngày thuê: Sat Feb 12 07:00:00 GMT+07:00 2000
+Ngày trả: Tue Feb 15 07:00:00 GMT+07:00 2000
+Tổng tiền thuê: 7200.0
+===============================================
+MaHD: 1
+MaPhieuThue: 1
+NgayLap: 17/12/2023
+TongTienDV: 250000.0
+===============================================
+Mã hoá đơn: 1
+Mã phiếu thuê: 1
+Ngày lập: Sun Dec 17 11:01:07 GMT+07:00 2023
+Tiền SDDV: 250000.0
+Tổng tiền thuê: 7200.0
+----------------------------
+Thành tiền: 257200.0
+
+Mã phiếu thuê: 2
+Mã khách hàng: 2
+Mã nhân viên: 1
+Mã phòng: 101
+Ngày thuê: Sat Feb 15 07:00:00 GMT+07:00 2000
+Ngày trả: Tue Feb 20 07:00:00 GMT+07:00 2000
+Tổng tiền thuê: 10000.0
+===============================================
+MaHD: 2
+MaPhieuThue: 2
+NgayLap: 18/12/2023
+TongTienDV: 50000.0
+===============================================
+Mã hoá đơn: 2
+Mã phiếu thuê: 2
+Ngày lập: Sun Dec 20 11:01:07 GMT+07:00 2023
+Tiền SDDV: 10000.0
+Tổng tiền thuê: 50000.0
+---------------------------------
+Thành tiền: 60000.0
+
+

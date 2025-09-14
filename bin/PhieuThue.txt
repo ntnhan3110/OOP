@@ -1,0 +1,8 @@
+Mã phiếu thuê: 1
+Mã khách hàng: 1
+Mã nhân viên: 1
+Mã phòng: 105
+Ngày thuê /Tháng/Năm & Giờ: Sat Feb 12 07:00:00 GMT+07:00 2000
+Ngày trả/Tháng/Năm & Giờ: Tue Feb 15 07:00:00 GMT+07:00 2000
+Tổng tiền: 72000.0
+===================================================

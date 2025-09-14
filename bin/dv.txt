@@ -1,0 +1,5 @@
+0001,Com suon,50000,Con
+0002,Nuoc suoi,10000,Con
+0003,Pho,50000,Het
+0004,Trai cay,50000,Con
+0005,Banh,15000,Con
